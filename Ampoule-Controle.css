@@ -1,0 +1,50 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    margin-top: 35px;
+    font-family: "Chivo Mono";
+    font-size: 4.5em;
+}
+#ampeApp{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* background: rgb(132, 8, 8 */
+    width: 100%;
+
+}
+.allAmpoule{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 20px;
+
+}
+img{
+    width: 350px;
+    height: 400px;
+    background:none;
+    border-radius: 25px;
+    margin: 10px;
+}
+button{
+    width: 265px;
+    height: 70px;
+    border: 0;
+    border-radius: 6px;
+    font-size: 47px;
+    font-family: "Chivo Mono";
+    background: rgb(241, 6, 6);
+    color: rgb(236, 228, 230);
+    transition: 0.3s;
+    font-style: italic;
+}
+button:hover{
+    background: rgb(132, 8, 8);
+    color: white;
+}
